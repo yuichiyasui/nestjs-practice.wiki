@@ -3,6 +3,13 @@
 nest new nestjs-practice
 ```
 
+サーバーを起動
+```
+npm run start
+
+npm run start:dev　// ホットリロードが有効になる
+```
+
 ## コントローラー作成
 ShopControllerを作成
 ```
