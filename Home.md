@@ -18,3 +18,15 @@ ShopControllerを作成
 ```
 nest generate controller shop
 ```
+
+## プロバイダー
+サービス作成
+```
+nest generate servise shop
+```
+
+## モジュール
+```
+nest generate module shop
+```
+
