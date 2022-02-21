@@ -35,7 +35,13 @@ nest generate servise shop
 ```
 
 ## モジュール
+コントローラーやサービスをmoduleにまとめる役割
 ```
 nest generate module shop
 ```
+
+## ミドルウェア
+クライアントからのリクエストとコントローラーの間に処理を入れる役割
+
+
 
