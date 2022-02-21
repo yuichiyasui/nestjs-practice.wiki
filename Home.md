@@ -19,6 +19,15 @@ ShopControllerを作成
 nest generate controller shop
 ```
 
+```
+# GET
+curl localhost:3000/shop
+curl localhost:3000/shop/1
+
+# POST
+curl -X POST -H "Content-Type: application/json" -d '{"id": 1, "name":"ラーメン屋"}' localhost:3000/shop
+```
+
 ## プロバイダー
 サービス作成
 ```
